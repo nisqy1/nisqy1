@@ -1,16 +1,19 @@
-## Hi there 👋
+| English |
 
-<!--
-**nisqy1/nisqy1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Ane
 
-Here are some ideas to get you started:
+CS student who likes turning ideas into code.
+Working with Python, SQL and JavaScript, mostly around data, automation and backend projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Still learning, still building.
+
+
+---
+| Português |
+
+Olá, sou a Ane
+
+Estudante de Ciência da Computação que gosta de transformar ideias em código.
+Trabalho com Python, SQL e JavaScript, principalmente com dados, automação e projetos backend.
+
+Sempre aprendendo, sempre construindo.
